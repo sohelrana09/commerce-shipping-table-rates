@@ -10,7 +10,7 @@
 
 **Table rate shipping for Adobe Commerce, built as an App Builder app.**
 
-Built by [Sohel Rana](https://sohelrana.io), Adobe Certified Master Architect and Claude Certified Architect – Foundations (CCAR-F).
+Built by [Sohel Rana](https://sohelrana.io), Adobe Certified Master Architect and Claude Certified Architect – Professional (CCAR-P) and Foundations (CCAR-F).
 
 [Quick start](#quick-start) · [Screenshots](#screenshots) · [Rate tables](docs/rate-tables.md) · [Webhook](docs/webhook.md) · [Contributing](CONTRIBUTING.md)
 
